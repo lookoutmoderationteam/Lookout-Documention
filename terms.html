@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hizmet Koşulları — Lookout</title>
+<meta name="description" content="Lookout Discord botu için hizmet koşulları.">
+<style>
+:root{--bg:#fbfaf7;--fg:#1d2327;--muted:#5c666d;--line:#d9dcd8;--accent:#2f5d62;--note:#eef3f2}
+@media (prefers-color-scheme:dark){:root{--bg:#161b1d;--fg:#e6e9e8;--muted:#9aa5aa;--line:#2c3437;--accent:#8cc3c8;--note:#1d2528}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.7 Georgia,"Times New Roman",serif}
+main{max-width:44rem;margin:0 auto;padding:2.5rem 1.25rem 4rem}
+nav{font:15px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif;display:flex;gap:1.25rem;padding-bottom:1rem;border-bottom:1px solid var(--line);margin-bottom:2rem;flex-wrap:wrap}
+nav a{color:var(--accent);text-decoration:none}
+nav a[aria-current]{font-weight:700;text-decoration:underline;text-underline-offset:4px}
+nav a:hover,nav a:focus-visible{text-decoration:underline}
+h1{font-size:2rem;line-height:1.2;margin:0 0 .25rem}
+.meta{color:var(--muted);font:15px system-ui,sans-serif;margin:0 0 2rem}
+h2{font-size:1.2rem;margin:2.25rem 0 .5rem;line-height:1.3}
+p,li{max-width:70ch}
+ul{padding-left:1.25rem}
+li{margin:.25rem 0}
+.note{background:var(--note);border-left:3px solid var(--accent);padding:.75rem 1rem;font:15px/1.6 system-ui,sans-serif;margin:1.5rem 0}
+a{color:var(--accent)}
+footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);color:var(--muted);font:14px system-ui,sans-serif}
+</style>
+</head>
+<body>
+<main>
+<nav aria-label="Sayfalar"><a href="index.html">Ana sayfa</a><a href="terms.html" aria-current="page">Hizmet Koşulları</a><a href="privacy.html">Gizlilik Politikası</a></nav>
+<h1>Hizmet Koşulları</h1>
+<p class="meta">Lookout • Son güncelleme: 21 Aralık 2026</p>
+
+<h2>1. Kabul</h2><p>Lookout (“Bot”), Lookout Moderation Team (“İşletmeci”) tarafından işletilen bir Discord botudur. Botu bir sunucuya eklemeniz veya komutlarını kullanmanız, bu Hizmet Koşulları’nı kabul ettiğiniz anlamına gelir. Kabul etmiyorsanız Botu kullanmayın.</p><h2>2. Hizmetin tanımı</h2><p>Bot, Discord sunucuları için şu işlevleri sunar:</p>
+<ul>
+<li>Roblox oyuncularının herkese açık profil bilgilerini, grup üyeliklerini, hesap yaşını ve gamepass sahipliğini sorgulama; işletmecinin belirlediği kara listedeki gruplara göre durum bildirme.</li>
+<li>Yetkili kişilerin bir kullanıcıya “İsyancı” rolü vermesi veya almasını sağlama.</li>
+<li>Yetkili kişilerin bir Discord kullanıcısını, botun yetkili olduğu sunucuların tamamından yasaklamasını sağlama.</li>
+<li>Sunucu yöneticilerinin hangi rollerin hangi komutları kullanabileceğini ayarlaması.</li>
+<li>Bir Roblox oyununun anti-leak sisteminin DataStore’a kaydettiği banları listeleme ve kaldırma.</li>
+<li>İşlemlerin bir webhook kanalına kaydedilmesi.</li>
+</ul><h2>3. Kullanım kuralları</h2><p>Botu kullanırken şunları kabul edersiniz:</p>
+<ul>
+<li>Discord’un Hizmet Şartları ve Topluluk Kuralları ile Roblox’un Kullanım Şartları’na uymak.</li>
+<li>Botu hukuka aykırı, taciz edici, ayrımcı veya haksız amaçlarla kullanmamak.</li>
+<li>Yetkinizin olmadığı komutlara erişmeye veya yetki kontrollerini aşmaya çalışmamak.</li>
+<li>Botu veya bağlı API’leri aşırı istekle yormamak, otomatik araçlarla kötüye kullanmamak.</li>
+<li>Botun hatalarını başkalarına zarar vermek için istismar etmemek; bulduğunuz güvenlik açıklarını İşletmeci’ye bildirmek.</li>
+</ul><h2>4. Yetki ve sunucu yöneticilerinin sorumluluğu</h2><p>Komutların çoğu yetkiye bağlıdır. Yönetici yetkisine sahip kişiler, hangi rollerin hangi komutları kullanabileceğini belirler. Bu nedenle:</p>
+<ul>
+<li>Yetki verdiğiniz kişiler ve onların bu yetkiyle yaptığı işlemlerden sunucu yöneticileri sorumludur.</li>
+<li>Rol verme, rol alma ve özellikle tüm sunuculardan yasaklama işlemleri, komutu kullanan yetkili kişinin kararıdır. İşletmeci bu kararların doğruluğundan, adilliğinden veya sonuçlarından sorumlu değildir.</li>
+<li>Yasaklamaların ilgili sunucuların kurallarına ve geçerli hukuka uygun olması komutu kullananın yükümlülüğündedir.</li>
+</ul><h2>5. Roblox verileri ve kara liste durumu</h2><p>Roblox verileri Roblox’un herkese açık servislerinden alınır. Bu verilerin doğruluğunu, güncelliğini veya sürekli erişilebilirliğini garanti edemeyiz. “Temiz” ve “Temiz değil” sonuçları, yalnızca ilgili sunucunun belirlediği kara liste gruplarına göre üretilen bilgilendirme amaçlı bir göstergedir.</p>
+<p class="note">Bu sonuçlar tek başına bir kişi hakkında karar vermek için kullanılmamalıdır. Önemli kararlarda bilgiyi ayrıca doğrulayın.</p><h2>6. Üçüncü taraf hizmetler</h2><p>Bot, Discord ve Roblox hizmetleri üzerinden çalışır. İşletmeci, Discord Inc. veya Roblox Corporation ile bağlantılı değildir ve bu şirketlerce onaylanmış değildir. Bu hizmetlerdeki kesintiler, değişiklikler veya kısıtlamalar Botun çalışmasını etkileyebilir.</p><h2>7. Hizmetin sunulması</h2><p>Bot “olduğu gibi” ve “mevcut haliyle” sunulur. Kesintisiz, hatasız veya her zaman erişilebilir olacağı garanti edilmez. İşletmeci, Botu önceden haber vermeden değiştirebilir, geçici olarak durdurabilir veya sonlandırabilir.</p><h2>8. Fikri mülkiyet</h2><p>Botun kaynak kodu, adı ve tasarımı İşletmeci’ye aittir. Bu koşullar size, Botu yalnızca amacına uygun biçimde kullanma hakkı verir; başka bir hak devretmez. Discord ve Roblox adları ilgili sahiplerinin ticari markalarıdır.</p><h2>9. Sorumluluğun sınırlandırılması</h2><p>Hukukun izin verdiği ölçüde İşletmeci; Botun kullanımından veya kullanılamamasından, yetkili kişilerin aldığı kararlardan, hatalı veya eksik Roblox verilerinden, veri kaybından ya da dolaylı zararlardan sorumlu tutulamaz. Kasıt veya ağır kusur hâlleri ile kanunen sınırlandırılamayacak sorumluluklar saklıdır.</p><h2>10. Erişimin engellenmesi</h2><p>Bu koşulları ihlal ettiğiniz anlaşılırsa İşletmeci, sizin veya sunucunuzun Botu kullanmasını önceden bildirmeksizin engelleyebilir. Siz de Botu sunucunuzdan çıkararak kullanımı dilediğiniz zaman bırakabilirsiniz.</p><h2>11. Gizlilik</h2><p>Kişisel verilerin nasıl işlendiği <a href="privacy.html">Gizlilik Politikası</a>’nda açıklanmıştır. Botu kullanarak bu politikayı da okuduğunuzu kabul edersiniz.</p><h2>12. Değişiklikler</h2><p>Bu koşulları zaman zaman güncelleyebiliriz. Güncel sürüm bu sayfada yayımlanır ve en üstteki tarih değişir. Güncellemeden sonra Botu kullanmaya devam etmeniz, yeni koşulları kabul ettiğiniz anlamına gelir.</p><h2>13. Uygulanacak hukuk</h2><p>Bu koşullara Türkiye Cumhuriyeti hukuku uygulanır. Uyuşmazlıklarda Ankara mahkemeleri ve icra daireleri yetkilidir. Tüketici mevzuatından doğan zorunlu haklarınız saklıdır.</p><h2>14. İletişim</h2><p>Sorularınız için: lookoutmoderationteam@gmail.com</p>
+<footer>İletişim: lookoutmoderationteam@gmail.com</footer>
+</main>
+</body>
+</html>

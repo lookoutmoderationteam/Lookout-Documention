@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gizlilik Politikası — Lookout</title>
+<meta name="description" content="Lookout Discord botu için gizlilik politikası.">
+<style>
+:root{--bg:#fbfaf7;--fg:#1d2327;--muted:#5c666d;--line:#d9dcd8;--accent:#2f5d62;--note:#eef3f2}
+@media (prefers-color-scheme:dark){:root{--bg:#161b1d;--fg:#e6e9e8;--muted:#9aa5aa;--line:#2c3437;--accent:#8cc3c8;--note:#1d2528}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.7 Georgia,"Times New Roman",serif}
+main{max-width:44rem;margin:0 auto;padding:2.5rem 1.25rem 4rem}
+nav{font:15px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif;display:flex;gap:1.25rem;padding-bottom:1rem;border-bottom:1px solid var(--line);margin-bottom:2rem;flex-wrap:wrap}
+nav a{color:var(--accent);text-decoration:none}
+nav a[aria-current]{font-weight:700;text-decoration:underline;text-underline-offset:4px}
+nav a:hover,nav a:focus-visible{text-decoration:underline}
+h1{font-size:2rem;line-height:1.2;margin:0 0 .25rem}
+.meta{color:var(--muted);font:15px system-ui,sans-serif;margin:0 0 2rem}
+h2{font-size:1.2rem;margin:2.25rem 0 .5rem;line-height:1.3}
+p,li{max-width:70ch}
+ul{padding-left:1.25rem}
+li{margin:.25rem 0}
+.note{background:var(--note);border-left:3px solid var(--accent);padding:.75rem 1rem;font:15px/1.6 system-ui,sans-serif;margin:1.5rem 0}
+a{color:var(--accent)}
+footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);color:var(--muted);font:14px system-ui,sans-serif}
+</style>
+</head>
+<body>
+<main>
+<nav aria-label="Sayfalar"><a href="index.html">Ana sayfa</a><a href="terms.html">Hizmet Koşulları</a><a href="privacy.html" aria-current="page">Gizlilik Politikası</a></nav>
+<h1>Gizlilik Politikası</h1>
+<p class="meta">Lookout • Son güncelleme: 21 Aralık 2026</p>
+
+<h2>1. Veri sorumlusu</h2><p>Bu politika, Lookout (“Bot”) tarafından kişisel verilerin nasıl işlendiğini açıklar. Botu Lookout Moderation Team işletir. İletişim: lookoutmoderationteam@gmail.com.</p><h2>2. Hangi verileri işliyoruz?</h2><p><strong>Discord verileri.</strong> Bir komut kullanıldığında şunlar işlenir: komutu kullanan kişinin Discord kullanıcı ID’si ve kullanıcı adı, sunucunun ID’si ve adı, kanal ID’si, komutun adı, girilen parametreler (ör. hedef kullanıcı, Roblox kullanıcı adı, yasaklama sebebi) ve işlem zamanı.</p>
+<p><strong>Moderasyon kayıtları.</strong> İsyancı rolü işlemlerinde ve tüm sunuculardan yasaklamada; yetkilinin ve hedef kullanıcının Discord ID’si, işlem sebebi ve her sunucudaki sonuç kaydedilir.</p>
+<p><strong>Yetki ayarları.</strong> Hangi rolün hangi komutu kullanabildiğini göstermek için sunucu ID’si, rol ID’si ve komut adı veritabanında saklanır.</p>
+<p><strong>Roblox verileri.</strong> Sorguladığınız Roblox kullanıcı adı için Roblox’un herkese açık servislerinden kullanıcı ID’si, görünen ad, hesap oluşturma tarihi, grup üyelikleri ve rolleri, avatar görseli ve (sorgulanırsa) gamepass sahipliği alınır. Bu bilgiler yalnızca yanıtı oluşturmak için kullanılır ve kalıcı olarak saklanmaz. Kullanıcı adı–ID eşleşmesi performans için birkaç dakika bellekte tutulur.</p>
+<p><strong>Anti-leak ban verileri.</strong> İşletmecinin tanımladığı Roblox DataStore’daki ban kayıtları (Roblox kullanıcı ID’si ve varsa sebep gibi alanlar) okunur; ban kaldırıldığında ilgili kayıt silinir. Kaldırma işleminde önceki kaydın kısa bir özeti işlem kaydına yazılır.</p>
+<p><strong>Teknik kayıtlar.</strong> Hata ve çalışma günlükleri bot sunucusunda döner log dosyalarında tutulur.</p>
+<p><strong>İşlemediğimiz veriler.</strong> Bot, sunucudaki mesaj içeriklerini okumaz. Özel mesajları, ses verilerini, e-posta adreslerini, ödeme bilgilerini veya IP adreslerinizi toplamaz.</p><h2>3. İşleme amaçları</h2><ul>
+<li>Komutları çalıştırmak ve yetki kontrollerini yapmak.</li>
+<li>Moderasyon işlemlerini izlenebilir kılmak ve kötüye kullanımı denetlemek.</li>
+<li>Hataları bulmak, Botun güvenliğini ve kararlılığını sağlamak.</li>
+<li>Hukuki yükümlülükleri yerine getirmek.</li>
+</ul>
+<p>Verileriniz reklam, profilleme veya satış amacıyla kullanılmaz.</p><h2>4. Saklama süreleri</h2><ul>
+<li><strong>Yetki ayarları:</strong> yetki silinene veya rol sunucudan kaldırılana kadar.</li>
+<li><strong>Log dosyaları:</strong> sunucuda sınırlı sayıda ve boyutta tutulur; eski dosyalar otomatik olarak üzerine yazılır.</li>
+<li><strong>Webhook kayıtları:</strong> İşletmecinin belirlediği Discord kanalında, İşletmeci silene kadar kalır.</li>
+<li><strong>Roblox sorgu sonuçları:</strong> kalıcı saklanmaz.</li>
+</ul><h2>5. Verilerin paylaşımı</h2><p>Verileri satmayız. Verilere yalnızca şu taraflar erişebilir:</p>
+<ul>
+<li><strong>Discord:</strong> Bot, Discord üzerinde çalışır; komutlar ve yanıtlar Discord altyapısından geçer.</li>
+<li><strong>Roblox:</strong> Sorgulanan Roblox kullanıcı adı ve ID’leri Roblox API’lerine gönderilir.</li>
+<li><strong>Barındırma sağlayıcısı:</strong> Bot, bir sunucuda veya bilgisayarda çalışır.</li>
+<li><strong>Kayıt kanalı:</strong> Webhook kanalını görebilen yetkililer.</li>
+<li><strong>Yetkili makamlar:</strong> Yalnızca hukuken zorunlu olduğunda.</li>
+</ul><h2>6. Güvenlik</h2><p>Bot token’ı ve API anahtarları kaynak koda yazılmaz, ortam değişkenlerinde saklanır. Komutlar yetki kontrolünden geçer ve girdiler doğrulanır. Yine de hiçbir sistemin tamamen güvenli olduğu garanti edilemez.</p><h2>7. Haklarınız</h2><p>6698 sayılı KVKK’nın 11. maddesi ve (uygulanıyorsa) GDPR kapsamında şu haklara sahipsiniz: verilerinizin işlenip işlenmediğini öğrenme, bilgi talep etme, düzeltilmesini veya silinmesini isteme, işlemeye itiraz etme ve şikâyet hakkı.</p>
+<p>Talepleriniz için lookoutmoderationteam@gmail.com adresine yazın. Başvurunuzu makul sürede, en geç 30 gün içinde yanıtlarız. Kimliğinizi doğrulamak için Discord kullanıcı ID’nizi ve talebinizin kapsamını belirtmeniz gerekebilir.</p>
+<p class="note">Bir sunucunun moderasyon kaydı (ör. yasaklama) o sunucunun yetkililerinin kararıdır; bu kararlarla ilgili talepleri öncelikle ilgili sunucu yönetimine iletmelisiniz.</p><h2>8. Çocukların gizliliği</h2><p>Bot, Discord’un izin verdiği asgari yaşın (en az 13 veya bulunduğunuz ülkede daha yüksekse o yaş) altındaki kişilere yönelik değildir. Böyle bir kişiye ait veri işlendiğini fark edersek ilgili veriyi sileriz.</p><h2>9. Üçüncü taraf politikalar</h2><p>Discord ve Roblox kendi gizlilik politikalarına göre çalışır. Bu politikalar bizim kontrolümüzde değildir; lütfen ilgili sitelerden inceleyin.</p><h2>10. Değişiklikler</h2><p>Bu politikayı zaman zaman güncelleyebiliriz. Güncel sürüm bu sayfada yayımlanır ve en üstteki tarih değişir.</p><h2>11. İletişim</h2><p>lookoutmoderationteam@gmail.com</p>
+<footer>İletişim: lookoutmoderationteam@gmail.com</footer>
+</main>
+</body>
+</html>
